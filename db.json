@@ -1,0 +1,13 @@
+{
+  "users": [
+    {
+      "fname": "jeevan",
+      "lname": "ks",
+      "email": "jeevan@gmail.com",
+      "pass": "123456",
+      "conformpass": "123456",
+      "id": "tHChd-7grlk"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
